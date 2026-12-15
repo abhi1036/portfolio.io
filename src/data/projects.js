@@ -4,7 +4,7 @@ export const projects = [
     number: "01",
     title: "AWS Two-Tier Web & Database Server",
     category: "AWS · Networking · Linux",
-    status: "Completed",
+    status: "Completed lab",
     featured: true,
     summary:
       "A two-tier deployment separating a public PHP web server from a private MySQL database server inside an AWS VPC.",
@@ -13,12 +13,14 @@ export const projects = [
     problem:
       "A web application should not expose its database directly to the public internet. The database tier needs to accept traffic only from the application server, while the web tier remains reachable by users.",
     solution:
-      "Deployed Apache and PHP on a public EC2 instance and MySQL 8.4 on a private EC2 instance. Configured VPC networking, routing, NAT access for private resources, and security-group rules restricting MySQL traffic to the web tier.",
+      "Deployed Apache and PHP on a public EC2 instance and MySQL on a separate private EC2 instance. Configured VPC networking, routing, NAT access for private resources, and security-group rules restricting MySQL traffic to the web tier.",
     architecture: [
       "Internet user",
       "Public subnet — EC2 web server (Apache + PHP)",
-      "Private subnet — EC2 database server (MySQL 8.4)",
+      "Private subnet — EC2 database server (MySQL)",
     ],
+    architectureImage:
+      "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/architecture/architecture.svg",
     highlights: [
       "Separated web and database tiers across public and private subnets.",
       "Configured VPC routing and NAT Gateway connectivity.",
@@ -27,22 +29,30 @@ export const projects = [
       "Imported the university database schema and verified remote queries.",
       "Validated the full browser-to-PHP-to-MySQL request flow.",
     ],
-    stack: ["AWS EC2", "VPC", "Public & private subnets", "NAT Gateway", "Security Groups", "Linux", "Apache", "PHP", "MySQL 8.4"],
+    stack: ["AWS EC2", "VPC", "Public & private subnets", "NAT Gateway", "Security Groups", "Linux", "Apache", "PHP", "MySQL"],
     lessons: [
       "Why databases should remain private and accept only necessary inbound traffic.",
       "How subnet routing and NAT affect private-instance connectivity.",
       "How MySQL bind addresses, users, host restrictions and grants work together.",
       "How to troubleshoot connectivity across application and database tiers.",
     ],
-    repo: "", // Add your own repository URL when published.
-    image: "/images/two-tier-architecture.png",
+    repo: "https://github.com/abhi1036/aws-two-tier-web-database",
+    gallery: [
+      { title: "VPC and subnets", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/01-vpc-and-subnets.webp" },
+      { title: "EC2 instances", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/02-ec2-instances.webp" },
+      { title: "Security groups", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/03-security-groups.webp" },
+      { title: "Web application", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/04-web-application.webp" },
+      { title: "Database records", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/05-database-records.webp" },
+      { title: "Private connectivity", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/06-private-connectivity.webp" },
+      { title: "Route tables", src: "https://raw.githubusercontent.com/abhi1036/aws-two-tier-web-database/main/screenshots/07-route-tables.webp" },
+    ],
   },
   {
     slug: "aws-high-availability-web-app",
     number: "02",
     title: "AWS High Availability Web Application",
     category: "AWS · High Availability · Operations",
-    status: "Completed",
+    status: "Completed lab",
     featured: true,
     summary:
       "A scalable web application architecture using an Application Load Balancer and EC2 Auto Scaling.",
@@ -51,7 +61,7 @@ export const projects = [
     problem:
       "A single web server can become a point of failure and may struggle when traffic increases. The application needs health checks and the ability to scale across instances.",
     solution:
-      "Used a Launch Template and Auto Scaling Group behind an Application Load Balancer. Configured target-group health checks and practiced supporting services for storage, database, monitoring and auditing.",
+      "Used a Launch Template and Auto Scaling Group behind an Application Load Balancer. Configured target-group health checks and integrated supporting services for storage, database, monitoring and auditing.",
     architecture: [
       "Users",
       "Application Load Balancer",
@@ -59,13 +69,15 @@ export const projects = [
       "Auto Scaling Group",
       "EC2 web instances",
     ],
+    architectureImage:
+      "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/architecture.png",
     highlights: [
       "Created a custom VPC with public subnets and internet routing.",
       "Configured EC2 Launch Templates and an Auto Scaling Group.",
       "Registered instances behind an Application Load Balancer.",
       "Configured target-group health checks and HTTP listener routing.",
-      "Practiced RDS for MySQL and S3 Cross-Region Replication separately.",
-      "Practiced CloudWatch alarms, SNS notifications and CloudTrail auditing.",
+      "Practiced RDS for MySQL and S3 Cross-Region Replication.",
+      "Configured CloudWatch alarms, SNS notifications and CloudTrail auditing.",
     ],
     stack: ["AWS EC2", "ALB", "Target Groups", "Auto Scaling", "Launch Templates", "VPC", "RDS", "S3", "CloudWatch", "SNS", "CloudTrail"],
     lessons: [
@@ -75,7 +87,19 @@ export const projects = [
       "How monitoring and audit services support operations.",
     ],
     repo: "https://github.com/abhi1036/aws-high-availability-web-app",
-    image: "/images/aws-high-availability.png",
+    gallery: [
+      { title: "Marketplace homepage", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/01-marketplace-homepage.png" },
+      { title: "Application Load Balancer", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/02-application-load-balancer.png" },
+      { title: "Healthy target group", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/03-target-group-healthy.png" },
+      { title: "EC2 instances", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/04-ec2-instances.png" },
+      { title: "Traffic distribution", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/05-traffic-distribution.png" },
+      { title: "Auto Scaling Group", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/06-auto-scaling-group.png" },
+      { title: "Launch Template", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/07-launch-template.png" },
+      { title: "RDS MySQL database", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/08-rds-mysql-database.png" },
+      { title: "S3 buckets", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/10-s3-buckets.png" },
+      { title: "S3 Cross-Region Replication", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/11-s3-cross-region-replication.png" },
+      { title: "CloudWatch dashboard", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/12-cloudwatch-dashboard.png" },
+    ],
   },
   {
     slug: "terraguard-climate-risk-tracker",
@@ -106,7 +130,6 @@ export const projects = [
       "Collaborating and delivering within a hackathon environment.",
     ],
     repo: "",
-    image: "/images/terragaurd.png",
   },
   {
     slug: "linux-administration-labs",
@@ -139,7 +162,6 @@ export const projects = [
       "How shell scripts automate repeatable tasks.",
     ],
     repo: "",
-    image: "/images/linux-labs.png",
   },
 ];
 
