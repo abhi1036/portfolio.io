@@ -160,7 +160,7 @@ export const projects = [
       "How SSH enables secure remote administration.",
       "How shell scripts automate repeatable tasks.",
     ],
-    repo: "",
+    repo: "https://github.com/abhi1036/linux-administration-labs",
   },
 ];
 
