@@ -97,7 +97,6 @@ export const projects = [
       { title: "Launch Template", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/07-launch-template.png" },
       { title: "RDS MySQL database", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/08-rds-mysql-database.png" },
       { title: "S3 buckets", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/10-s3-buckets.png" },
-      { title: "S3 Cross-Region Replication", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/11-s3-cross-region-replication.png" },
       { title: "CloudWatch dashboard", src: "https://raw.githubusercontent.com/abhi1036/aws-high-availability-web-app/main/screenshots/12-cloudwatch-dashboard.png" },
     ],
   },
