@@ -76,7 +76,7 @@ export const projects = [
       "Configured EC2 Launch Templates and an Auto Scaling Group.",
       "Registered instances behind an Application Load Balancer.",
       "Configured target-group health checks and HTTP listener routing.",
-      "Practiced RDS for MySQL and S3 Cross-Region Replication.",
+      "Practiced Amazon RDS for MySQL and supporting AWS services.",
       "Configured CloudWatch alarms, SNS notifications and CloudTrail auditing.",
     ],
     stack: ["AWS EC2", "ALB", "Target Groups", "Auto Scaling", "Launch Templates", "VPC", "RDS", "S3", "CloudWatch", "SNS", "CloudTrail"],
