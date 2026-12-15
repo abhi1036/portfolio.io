@@ -1,6 +1,23 @@
 # Abhishek Gadekar — Cloud Engineer Portfolio
 
-A minimal, multi-page portfolio built with React, Vite, Tailwind CSS, React Router and Framer Motion.
+A minimal, responsive, multi-page portfolio built with React, Vite, Tailwind CSS, React Router and Framer Motion.
+
+## Portfolio sections
+
+- Home — professional introduction and areas of focus.
+- About — background and career direction.
+- Projects — AWS infrastructure, Linux administration and geospatial work.
+- Project case studies — architecture, implementation details, technologies and deployment evidence.
+- Skills — technical skill groups.
+- Certifications & achievements — verified credentials as they are added.
+- Contact — professional contact links.
+
+## Featured projects
+
+1. [AWS Two-Tier Web & Database Server](https://github.com/abhi1036/aws-two-tier-web-database) — public Apache/PHP web tier communicating with a private MySQL database tier through VPC networking and security-group controls.
+2. [AWS High Availability Web Application](https://github.com/abhi1036/aws-high-availability-web-app) — Application Load Balancer, Target Groups, EC2 Auto Scaling, RDS, S3 replication, CloudWatch, SNS and CloudTrail.
+
+Additional portfolio work includes TerraGuard, developed for NASA Space Apps Challenge 2025, and Linux administration labs.
 
 ## Run locally
 
@@ -9,8 +26,6 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite.
-
 ## Production build
 
 ```bash
@@ -18,27 +33,24 @@ npm run build
 npm run preview
 ```
 
-## Before publishing
+## Deployment on Vercel
 
-Update the following placeholders and verify every claim:
+Import this repository into Vercel and use:
 
-1. `src/data/profile.js` — email, LinkedIn, GitHub and resume URL.
-2. `src/data/projects.js` — add the final public repository URLs and screenshots.
-3. Add your resume PDF at `public/Abhishek-Gadekar-Resume.pdf`.
-4. Add project screenshots under `public/images/` and update the image paths in `projects.js`.
-5. Add verified certification names, issuers and credential links in `src/data/profile.js`.
-
-## Deployment
-
-Import the repository into Vercel. The default Vite build settings are:
-
+- Framework preset: Vite
 - Build command: `npm run build`
 - Output directory: `dist`
 
-For a Vercel deployment, the included `vercel.json` rewrites application routes to `index.html`.
+The included `vercel.json` rewrites application routes to `index.html` so direct navigation to project detail pages works.
 
-## Project notes
+## Project evidence
 
-The AWS Two-Tier Web & Database Server entry describes the working architecture discussed for this portfolio: public Apache/PHP web EC2, private MySQL 8.4 database EC2, VPC networking, NAT Gateway, security-group-restricted TCP 3306, and a host-restricted read-only database account.
+Project architecture diagrams and screenshots are loaded from the corresponding public project repositories. This keeps the portfolio repository lightweight while preserving links to the original implementation and evidence.
 
-The linked `linux-web-db-project` repository is a reference implementation, not necessarily your own repository. Replace the project link with your own public repository when it is ready.
+## Contact
+
+- GitHub: [abhi1036](https://github.com/abhi1036)
+- LinkedIn: [Abhishek Gadekar](https://www.linkedin.com/in/abhishek-gadekar34/)
+- Email: [abhigadekar34@gmail.com](mailto:abhigadekar34@gmail.com)
+
+The resume PDF is available at `public/Abhishek-Gadekar-Resume.pdf`.
