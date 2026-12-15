@@ -18,7 +18,7 @@ export default function Home() {
     <div id="top">
       <section className="hero section-space">
         <motion.div className="hero-copy" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
-          <div className="hero-profile"><img src="/profile.webp" alt="Abhishek Gadekar" /><p className="eyebrow"><span className="availability-dot" /> CLOUD & DEVOPS ENGINEER · INDIA</p></div>
+          <div className="hero-profile"><img src="/profile.jpeg" alt="Abhishek Gadekar" /><p className="eyebrow"><span className="availability-dot" /> CLOUD & DEVOPS ENGINEER · INDIA</p></div>
           <h1>Building reliable systems, <span>one layer at a time.</span></h1>
           <p className="hero-description">{profile.intro}</p>
           <div className="hero-actions">
