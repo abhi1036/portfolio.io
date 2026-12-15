@@ -38,23 +38,42 @@ export default function ProjectDetail() {
 
       <section className="detail-section">
         <p className="eyebrow">03 / BUILD DETAILS</p><h2>Architecture at a glance</h2>
+        {project.architectureImage && (
+          <a className="architecture-image-wrap" href={project.architectureImage} target="_blank" rel="noreferrer">
+            <img className="architecture-image" src={project.architectureImage} alt={`${project.title} architecture diagram`} loading="lazy" />
+          </a>
+        )}
         <div className="architecture-list">
           {project.architecture.map((item, index) => <div className="architecture-step" key={item}><span>{String(index + 1).padStart(2, "0")}</span><strong>{item}</strong>{index < project.architecture.length - 1 && <span className="architecture-arrow">↓</span>}</div>)}
         </div>
       </section>
 
+      {project.gallery?.length > 0 && (
+        <section className="detail-section">
+          <p className="eyebrow">04 / PROJECT EVIDENCE</p><h2>Deployment screenshots</h2>
+          <div className="project-gallery">
+            {project.gallery.map((item) => (
+              <a className="gallery-item" href={item.src} target="_blank" rel="noreferrer" key={item.src}>
+                <img src={item.src} alt={item.title} loading="lazy" />
+                <span>{item.title}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="detail-section">
-        <p className="eyebrow">04 / WHAT WAS DONE</p><h2>Implementation highlights</h2>
+        <p className="eyebrow">05 / WHAT WAS DONE</p><h2>Implementation highlights</h2>
         <ul className="check-list">{project.highlights.map((item) => <li key={item}><CheckCircle2 size={17} />{item}</li>)}</ul>
       </section>
 
       <section className="detail-section">
-        <p className="eyebrow">05 / TECHNOLOGIES</p><h2>Tools & services</h2>
+        <p className="eyebrow">06 / TECHNOLOGIES</p><h2>Tools & services</h2>
         <div className="tag-list large-tags">{project.stack.map((item) => <span className="tag" key={item}>{item}</span>)}</div>
       </section>
 
       <section className="detail-section">
-        <p className="eyebrow">06 / TAKEAWAYS</p><h2>What I learned</h2>
+        <p className="eyebrow">07 / TAKEAWAYS</p><h2>What I learned</h2>
         <ul className="plain-list">{project.lessons.map((item) => <li key={item}>{item}</li>)}</ul>
       </section>
 
