@@ -3,10 +3,10 @@ export const profile = {
   shortName: "Abhishek",
   role: "Cloud & DevOps Engineer",
   location: "India",
-  email: "abhigadekar34@gmail.com", // TODO: replace
-  github: "https://github.com/abhi1036", // TODO: replace
-  linkedin: "https://www.linkedin.com/in/abhishek-gadekar34/", // TODO: replace
-  resume: "/Abhishek-Gadekar-Resume.pdf", // Add your PDF to public/
+  email: "abhigadekar34@gmail.com",
+  github: "https://github.com/abhi1036",
+  linkedin: "https://www.linkedin.com/in/abhishek-gadekar34/",
+  resume: "/Abhishek-Gadekar-Resume.pdf",
   intro:
     "Engineering graduate focused on cloud infrastructure, Linux administration, and building reliable applications on AWS.",
   about:
@@ -14,7 +14,4 @@ export const profile = {
   focusAreas: ["AWS infrastructure", "Linux administration", "Networking", "Automation with Python"],
 };
 
-export const certifications = [
-  // Add only certifications you have earned. Example:
-  // { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", year: "2026", credentialUrl: "https://..." }
-];
+export const certifications = [];
